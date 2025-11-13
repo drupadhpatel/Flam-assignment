@@ -102,3 +102,5 @@ For manual validation:
 - Backup `data/queue.db` or point `QUEUECTL_DATA_DIR` to persistent storage.
 - Monitor `worker_heartbeats` via `queuectl heartbeat` or integrate the table with external observability tooling.
 
+## demo video drive link
+- https://drive.google.com/file/d/1Gbf933FHLihCHEWGOMMwxZWheYryImeo/view?usp=drive_link
