@@ -1,0 +1,29 @@
+{
+  "name": "queuectl",
+  "version": "0.1.0",
+  "description": "CLI-based background job queue system with persistence, retries, and DLQ.",
+  "main": "index.js",
+  "bin": {
+    "queuectl": "./bin/queuectl.js"
+  },
+  "scripts": {
+    "start": "node ./bin/queuectl.js",
+    "dev": "NODE_ENV=development node ./bin/queuectl.js",
+    "test": "node ./scripts/smoke.js"
+  },
+  "keywords": [
+    "job-queue",
+    "cli",
+    "workers",
+    "dead-letter"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^12.4.1",
+    "commander": "^14.0.2",
+    "dayjs": "^1.11.19",
+    "fs-extra": "^11.3.2",
+    "nanoid": "^5.1.6"
+  }
+}

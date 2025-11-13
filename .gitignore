@@ -1,0 +1,12 @@
+node_modules
+data/*
+logs/*
+!data/.gitkeep
+!logs/.gitkeep
+*.sqlite
+*.db
+*.log
+.DS_Store
+dist
+tmp
+
